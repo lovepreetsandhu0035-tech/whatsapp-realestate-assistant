@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-realestate-assistant",
+  "version": "1.0.0",
+  "description": "WhatsApp AI lead assistant for real estate agents",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node scratch/test-webhook.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.6.0",
+    "googleapis": "^144.0.0",
+    "axios": "^1.6.8",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "openai": "^4.47.1"
+  }
+}
